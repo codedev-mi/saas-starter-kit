@@ -1,0 +1,490 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+    --vz-primary: #3cb089 !important;
+    --vz-primary-rgb: 60, 176, 137 !important;
+    --vz-info: #17604a !important;
+    --vz-info-rgb: 23, 96, 74 !important;
+    --vz-success: #3cb089 !important;
+    --vz-success-rgb: 60, 176, 137 !important;
+    --vz-link-color: #3cb089 !important;
+    --vz-link-hover-color: #2a8a69 !important;
+    --vz-vertical-menu-bg: #082f27 !important;
+    --vz-vertical-menu-item-color: #a8c5bb !important;
+    --vz-vertical-menu-item-hover-color: #ffffff !important;
+    --vz-vertical-menu-item-active-color: #ffffff !important;
+    --vz-vertical-menu-item-active-bg: #3cb089 !important;
+    --vz-vertical-menu-title-color: #4a756b !important;
+    --vz-footer-bg: #082f27 !important;
+    /* Themed Footer */
+    --vz-footer-color: #a8c5bb !important;
+}
+
+/* Eliminate Waves Ripples Blue */
+.waves-effect.waves-primary .waves-ripple {
+    background-color: rgba(60, 176, 137, 0.4) !important;
+}
+
+/* Accordion Primary Theming */
+.accordion-primary .accordion-item .accordion-button:not(.collapsed) {
+    color: #3cb089 !important;
+    background-color: rgba(60, 176, 137, 0.1) !important;
+}
+
+.accordion-fill-primary .accordion-item .accordion-button:not(.collapsed) {
+    background-color: #3cb089 !important;
+}
+
+/* Avatar and Progress Bars */
+.avatar-title {
+    background-color: #3cb089 !important;
+}
+
+.progress-primary .progress-bar {
+    background-color: #3cb089 !important;
+}
+
+.list-group-fill-primary.list-group-item {
+    background-color: #3cb089 !important;
+    border-color: #3cb089 !important;
+}
+
+/* Badge primary gradient */
+.badge-gradient-primary {
+    background: linear-gradient(135deg, #3cb089 0%, #17604a 100%) !important;
+}
+
+/* Forms and Badges */
+.form-check-primary .form-check-input:checked,
+.form-radio-primary .form-check-input:checked {
+    background-color: #3cb089 !important;
+    border-color: #3cb089 !important;
+}
+
+.badge-label.bg-primary:before {
+    border-right-color: #3cb089 !important;
+}
+
+/* Alert styling */
+.alert-primary {
+    background-color: #eaf5f0 !important;
+    border-color: #3cb089 !important;
+    color: #0f4035 !important;
+}
+
+.alert-border-left.alert-primary {
+    border-left-color: #3cb089 !important;
+}
+
+.alert-top-border.alert-primary {
+    border-top-color: #3cb089 !important;
+}
+
+/* Aggressive Green Theme Force */
+[data-sidebar=dark],
+[data-sidebar=blue],
+[data-sidebar=brand],
+[data-sidebar=gradient],
+[data-sidebar=gradient-2],
+[data-sidebar=gradient-3],
+[data-sidebar=gradient-4] {
+    --vz-vertical-menu-bg: #082f27 !important;
+    --vz-vertical-menu-item-color: #a8c5bb !important;
+    --vz-vertical-menu-item-hover-color: #ffffff !important;
+    --vz-vertical-menu-item-active-color: #ffffff !important;
+    --vz-vertical-menu-item-active-bg: #3cb089 !important;
+    --vz-vertical-menu-title-color: #4a756b !important;
+    background-color: #082f27 !important;
+    background-image: none !important;
+}
+
+
+body {
+    background-color: #082f27 !important;
+    font-family: 'Nunito', sans-serif !important;
+}
+
+/* Card modifications */
+.card {
+    border-radius: 1.5rem !important;
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03) !important;
+    padding: 0.8rem;
+    background-color: #ffffff;
+}
+
+/* Make page-content rounded */
+.main-content {
+    background-color: #082f27 !important;
+}
+
+.page-content {
+    background-color: #f7fbf9 !important;
+    border-radius: 2rem 0 0 2rem !important;
+    min-height: 100vh;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+}
+
+.card-header {
+    background-color: transparent !important;
+    border-bottom: none !important;
+    padding-top: 1rem !important;
+    padding-bottom: 0 !important;
+    border-radius: 1.5rem 1.5rem 0 0 !important;
+}
+
+.card-title {
+    font-size: 16px !important;
+    font-weight: 800 !important;
+}
+
+.rounded-top {
+    border-radius: 1.5rem 1.5rem 0 0 !important;
+}
+
+/* Button modifications (Pill shaped, shadows) */
+.btn {
+    border-radius: 50rem !important;
+    font-weight: 700 !important;
+    padding: 0.6rem 1.5rem !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.btn-primary {
+    background-color: #3cb089 !important;
+    border-color: #3cb089 !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    background-color: #2a8a69 !important;
+    border-color: #2a8a69 !important;
+}
+
+.btn-soft-primary {
+    background-color: #eaf5f0 !important;
+    color: #0f4035 !important;
+}
+
+.btn-soft-success {
+    background-color: #eafbee !important;
+    color: #15cb4b !important;
+}
+
+/* Forms elements */
+.form-control,
+.form-select,
+textarea.form-control {
+    border-radius: 1rem !important;
+    border: 1px solid #e1e5eb !important;
+    padding: 0.8rem 1.2rem !important;
+    background-color: #f8fafc !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    box-shadow: 0 0 0 3px rgba(60, 176, 137, 0.1) !important;
+    border-color: #3cb089 !important;
+    background-color: #ffffff !important;
+}
+
+/* Global blue overrides to green */
+.text-primary,
+.text-info {
+    color: #3cb089 !important;
+}
+
+.bg-primary,
+.bg-info {
+    background-color: #3cb089 !important;
+}
+
+.bg-primary-subtle,
+.bg-info-subtle {
+    background-color: #eaf5f0 !important;
+    color: #0f4035 !important;
+}
+
+.btn-primary,
+.btn-info {
+    background-color: #3cb089 !important;
+    border-color: #3cb089 !important;
+}
+
+.btn-soft-primary,
+.btn-soft-info {
+    background-color: #eaf5f0 !important;
+    color: #0f4035 !important;
+}
+
+/* Breadcrumb active color */
+.breadcrumb-item.active {
+    color: #3cb089 !important;
+}
+
+.breadcrumb-item a {
+    color: #64847c !important;
+}
+
+.app-menu,
+.navbar-menu,
+.app-menu .navbar-brand-box {
+    background: #082f27 !important;
+    background-color: #082f27 !important;
+    background-image: none !important;
+    border-right: none !important;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4) !important;
+}
+
+.navbar-menu .navbar-nav .nav-link {
+    border-radius: 50rem !important;
+    /* Fully rounded pill */
+    margin: 0.3rem 1rem !important;
+    padding: 0.7rem 1.5rem !important;
+    transition: all 0.2s;
+    color: #a8c5bb !important;
+    /* Brighter Muted Green for contrast */
+}
+
+.navbar-menu .navbar-nav .nav-link.active {
+    background-color: #3cb089 !important;
+    /* Active green capsule */
+    color: #ffffff !important;
+    font-weight: 800 !important;
+    box-shadow: 0 4px 15px rgba(60, 176, 137, 0.3) !important;
+}
+
+.navbar-menu .navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #ffffff !important;
+}
+
+/* Force Green on Sidebar components */
+.navbar-menu,
+.app-menu,
+.navbar-brand-box,
+#scrollbar,
+.simplebar-content-wrapper,
+.simplebar-mask {
+    background: #082f27 !important;
+    background-color: #082f27 !important;
+}
+
+.menu-title span {
+    color: #5ba38f !important;
+    /* Muted teal-green for titles */
+    font-weight: 800 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+}
+
+/* Tabs and Pills Custom Styles */
+.nav-tabs-custom .nav-link.active {
+    background-color: #3cb089 !important;
+    color: #fff !important;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #3cb089 !important;
+    color: #fff !important;
+}
+
+.nav-tabs-custom .nav-link {
+    border-radius: 1rem !important;
+    margin: 0 5px;
+}
+
+#page-topbar {
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+/* Ensure Logo text is white */
+.logo span.logo-lg h3 {
+    color: #ffffff !important;
+}
+
+/* Rounded elements */
+.avatar-md,
+.avatar-sm,
+.avatar-xs,
+.avatar-lg,
+.avatar-title {
+    border-radius: 1rem !important;
+}
+
+.rounded-circle {
+    border-radius: 50rem !important;
+}
+
+.badge {
+    border-radius: 50rem !important;
+    padding: 0.4em 0.8em !important;
+    font-weight: 600;
+}
+
+/* Colorful Dashboard Cards (Like Image) */
+.dash-card-1 {
+    background: #0f4035 !important;
+    color: #fff !important;
+}
+
+.dash-card-2 {
+    background: #3cb089 !important;
+    color: #fff !important;
+}
+
+.dash-card-3 {
+    background: #17604a !important;
+    color: #fff !important;
+}
+
+.dash-card-4 {
+    background: #082f27 !important;
+    color: #fff !important;
+}
+
+/* Deep Green for Headers */
+
+/* Enforce white text and specific shadow on colorful cards */
+.dash-card-1 *,
+.dash-card-2 *,
+.dash-card-3 *,
+.dash-card-4 * {
+    color: #ffffff !important;
+}
+
+.dash-card-1 .avatar-title {
+    background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.dash-card-2 .avatar-title {
+    background: rgba(0, 0, 0, 0.1) !important;
+}
+
+.dash-card-3 .avatar-title {
+    background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.dash-card-4 .avatar-title {
+    background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.dash-card-1 {
+    box-shadow: 0 10px 25px rgba(15, 64, 53, 0.3) !important;
+}
+
+.dash-card-2 {
+    box-shadow: 0 10px 25px rgba(60, 176, 137, 0.4) !important;
+}
+
+.dash-card-3 {
+    box-shadow: 0 10px 25px rgba(23, 96, 74, 0.3) !important;
+}
+
+.dash-card-4 {
+    box-shadow: 0 10px 25px rgba(8, 47, 39, 0.3) !important;
+}
+
+/* Timeline pill formatting */
+.acitivity-timeline .acitivity-item {
+    background: #f8fafc;
+    border-radius: 1rem;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+    border: 1px solid #f1f5f9 !important;
+}
+
+.acitivity-timeline:before {
+    display: none;
+    /* Hide the connecting line */
+}
+
+/* Tables spacing and roundness */
+.table {
+    border-collapse: separate;
+    border-spacing: 0 0.5rem;
+}
+
+.table tbody tr {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    border-radius: 1rem;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.table tbody tr td,
+.table tbody tr th {
+    border: none !important;
+    background: transparent !important;
+    padding: 1rem 0.75rem;
+}
+
+.table tbody tr td:first-child {
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+}
+
+.table tbody tr td:last-child {
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+.table thead th {
+    border-bottom: none !important;
+    background: transparent !important;
+    color: #8792a0 !important;
+    font-weight: 700;
+}
+
+/* Auth Cards */
+.auth-page-wrapper .card {
+    border-radius: 2rem !important;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.06) !important;
+    padding: 1.5rem;
+}
+
+.auth-one-bg {
+    background-color: #082f27 !important;
+    background-image: none !important;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    color: #4a756b !important;
+}
+
+.footer {
+    background-color: #082f27 !important;
+    color: #a8c5bb !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Sidebar Logo Reset - Fix Clipping */
+.app-menu .navbar-brand-box {
+    padding: 0 1.2rem !important;
+    display: flex !important;
+    align-items: center !important;
+    height: 20px !important;
+    min-height: 90px !important;
+    overflow: visible !important;
+}
+
+.app-menu .logo-lg h3 {
+    margin: 0 !important;
+    line-height: 1 !important;
+}
+
+/* Hide incorrect floating brand box in header */
+.horizontal-logo {
+    display: none !important;
+}
